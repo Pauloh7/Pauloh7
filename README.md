@@ -29,8 +29,6 @@ Meus projetos tentam provar que a coleta deu certo, não só supor.
 - **IA:** RAG com pgvector · LangGraph · Ollama · API do Claude
 - **Engenharia:** FastAPI · Docker · pytest · GitHub Actions
 
-<!-- TODO (Paulo): seção de contato, quando tiver os links
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/SEU-USUARIO) · e-mail: SEU-EMAIL
--->
+[LinkedIn](https://www.linkedin.com/in/paulo-henrique-4a849139) · [pauloh.gomes@gmail.com](mailto:pauloh.gomes@gmail.com)
