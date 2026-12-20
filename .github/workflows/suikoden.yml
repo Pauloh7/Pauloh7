@@ -1,0 +1,45 @@
+# Gera o Riou (Suikoden II) correndo sobre o gráfico de contribuições e
+# publica os SVGs no branch "output-suikoden" (o "output" é da cobrinha).
+name: suikoden
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # a cada 6 horas
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - suikoden/**
+      - .github/workflows/suikoden.yml
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar SVGs
+        env:
+          GH_LOGIN: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTDIR: dist
+        run: python suikoden/generate.py
+
+      - name: Publicar no branch output-suikoden
+        run: |
+          set -eu
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output-suikoden
+          git rm -rf --cached . >/dev/null
+          git add -f dist/suikoden-run.svg dist/suikoden-run-dark.svg
+          git commit -m "Atualiza SVGs do Suikoden ($(date -u +'%Y-%m-%dT%H:%MZ'))"
+          git push --force origin output-suikoden

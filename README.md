@@ -54,6 +54,14 @@ Meus projetos tentam provar que a coleta deu certo, não só supor.
 
 <p align="center">
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pauloh7/Pauloh7/output-suikoden/dist/suikoden-run-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pauloh7/Pauloh7/output-suikoden/dist/suikoden-run.svg" />
+  <img alt="Riou, de Suikoden II, correndo pelo gráfico de contribuições" src="https://raw.githubusercontent.com/Pauloh7/Pauloh7/output-suikoden/dist/suikoden-run.svg" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pauloh7/Pauloh7/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pauloh7/Pauloh7/output/github-snake.svg" />
   <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Pauloh7/Pauloh7/output/github-snake.svg" />
