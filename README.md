@@ -60,12 +60,4 @@ Meus projetos tentam provar que a coleta deu certo, não só supor.
 </picture>
 </p>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pauloh7/Pauloh7/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pauloh7/Pauloh7/output/github-snake.svg" />
-  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Pauloh7/Pauloh7/output/github-snake.svg" />
-</picture>
-</p>
-
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:DB2777,100:6D28D9&height=110&section=footer" />
