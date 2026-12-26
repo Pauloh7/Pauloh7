@@ -54,11 +54,6 @@ Meus projetos tentam provar que a coleta deu certo, não só supor.
 ## 📊 GitHub
 
 <p align="center">
-  <img height="150" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=Pauloh7&show_icons=true&hide_rank=true&hide=stars,issues,contribs&theme=tokyonight&hide_border=true" />
-  <img height="150" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pauloh7&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
   <img alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=Pauloh7&theme=tokyonight&hide_border=true" />
 </p>
 

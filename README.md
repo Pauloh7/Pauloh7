@@ -54,11 +54,6 @@ My projects try to prove that the collection worked, not just assume it.
 ## 📊 GitHub
 
 <p align="center">
-  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Pauloh7&show_icons=true&hide_rank=true&hide=stars,issues,contribs&theme=tokyonight&hide_border=true" />
-  <img height="150" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pauloh7&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
   <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Pauloh7&theme=tokyonight&hide_border=true" />
 </p>
 
