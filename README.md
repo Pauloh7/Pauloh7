@@ -21,18 +21,19 @@ My projects try to prove that the collection worked, not just assume it.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**scraping-fleet**](https://github.com/Pauloh7/scraping-fleet) | Distributed scraper that proves it got everything. Workers share a queue and one adaptive pace per domain, and scale from 0 to 8 on Kubernetes. On a real gazette, 567 articles from 193 entities matched the codes in that day's PDF editions. | Python, Redis Streams, MySQL, SQLAlchemy, Kubernetes, KEDA, Prometheus, Grafana |
+| [**scraping-fleet**](https://github.com/Pauloh7/scraping-fleet) | Distributed scraper that proves it got everything. Workers share a queue and one adaptive pace per domain, and scale from 0 to 8 on Kubernetes. On a real gazette, 567 articles from 193 entities matched the codes in that day's PDF editions. [Results](https://pauloh7.github.io/scraping-fleet/). | Python, Redis Streams, MySQL, SQLAlchemy, Kubernetes, KEDA, Prometheus, Grafana |
 | [**price-witness**](https://github.com/Pauloh7/price-witness) | Reads the prices of 23 Brazilian stores every day and records one only when two parts of the page agree on it. A block is never taken for a sold-out product. [Live prices](https://pauloh7.github.io/price-witness/). | Python, httpx, parsel, SQLite, GitHub Actions |
+| [**CrawlerJus**](https://github.com/Pauloh7/CrawlerJus) | API for court case lookups at a Brazilian state court (TJRS). Rebuilds the site's authentication (proof of work plus a secret derived in its JavaScript) with plain HTTP requests, no browser. | FastAPI, Redis, PostgreSQL, LangGraph, Ollama |
+| [**pipeline-vagas**](https://github.com/Pauloh7/pipeline-vagas) | Collects job postings from three sources, joins those repeated across sources and reads the requirements with an LLM. In the 11,874 postings of December 16, 2026, Gmail is the 2nd most requested skill counting jobs and the 509th counting companies: 1,440 of its 1,450 jobs come from one company. [Results](https://pauloh7.github.io/pipeline-vagas/). | Scrapy, DuckDB, dbt, Dagster, Claude / Llama |
 | [**brokenpage**](https://github.com/Pauloh7/brokenpage) | Tests a scraper by damaging a saved page in many small ways and reporting each one that gave wrong data and no error. Python library and pytest fixture: `pip install brokenpage` ([PyPI](https://pypi.org/project/brokenpage/)). | Python, lxml, pytest |
 | [**fingerprint-lab**](https://github.com/Pauloh7/fingerprint-lab) | Measures what 25 scraping clients and browsers reveal (TLS/JA3/JA4, HTTP/2 and JavaScript) against Chrome and Firefox opened by hand, and which fixes work. All against `localhost`. | Python, Playwright, Selenium, curl_cffi, nodriver, Camoufox, Puppeteer |
-| [**sensor-readout**](https://github.com/Pauloh7/sensor-readout) | Reports which browser APIs a bot-detection script reads and what changed between versions, even when the code is obfuscated. | TypeScript, Playwright |
-| [**extract-verdict**](https://github.com/Pauloh7/extract-verdict) | Small Ruby library that turns search-like pages into JSON and says whether the list can be trusted. It also notices when the site answers a different search than the one you made. | Ruby, Nokogiri |
-| [**sentinela-editais**](https://github.com/Pauloh7/sentinela-editais) | Collects procurement notices from 37 Brazilian city halls every day and checks each run against the portal's own export and the national procurement portal. [Live panel](https://pauloh7.github.io/sentinela-editais/). | Python, httpx, pytest, GitHub Actions |
-| [**pipeline-vagas**](https://github.com/Pauloh7/pipeline-vagas) | Job postings pipeline: collection (Ashby, Lever, Himalayas), deduplication across sources, requirement extraction with an LLM and a dimensional warehouse, on a daily schedule. | Scrapy, DuckDB, dbt, Dagster, Claude / Llama |
-| [**CrawlerJus**](https://github.com/Pauloh7/CrawlerJus) | API for court case lookups at a Brazilian state court (TJRS). Rebuilds the site's authentication (proof of work plus a secret derived in its JavaScript) with plain HTTP requests, no browser. | FastAPI, Redis, PostgreSQL, LangGraph, Ollama |
-| [**JurisRAG**](https://github.com/Pauloh7/ai_legal_research) | Legal RAG: vector and lexical search over court decision summaries, with answers that cite their source. Runs locally. | pgvector, Ollama, FastAPI |
 
-JurisRAG has its README in Portuguese.
+**More projects**
+
+- [**sentinela-editais**](https://github.com/Pauloh7/sentinela-editais): collects procurement notices from 37 Brazilian city halls every day and checks each run against the portal's own export and the national procurement portal. [Live panel](https://pauloh7.github.io/sentinela-editais/) (Python, httpx, pytest, GitHub Actions).
+- [**sensor-readout**](https://github.com/Pauloh7/sensor-readout): reports which browser APIs a bot-detection script reads and what changed between versions, even when the code is obfuscated (TypeScript, Playwright).
+- [**extract-verdict**](https://github.com/Pauloh7/extract-verdict): small Ruby library that turns search-like pages into JSON and says whether the list can be trusted (Ruby, Nokogiri).
+- [**JurisRAG**](https://github.com/Pauloh7/ai_legal_research): legal RAG with vector and lexical search over court decision summaries, with answers that cite their source. Runs locally. README in Portuguese (pgvector, Ollama, FastAPI).
 
 ## 🌱 Open source
 
