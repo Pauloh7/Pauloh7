@@ -37,6 +37,7 @@ My projects try to prove that the collection worked, not just assume it.
 
 ## 🌱 Open source
 
+- [curl_cffi](https://github.com/lexiforest/curl_cffi) (Python HTTP client that impersonates browsers): fixed two Safari 18.4 profiles that were rejected as "not supported" and added a test that tries every advertised browser name ([PR #934](https://github.com/lexiforest/curl_cffi/pull/934), merged, released in 0.18.0).
 - [Querido Diário](https://github.com/okfn-brasil/querido-diario) (Open Knowledge Brasil):
   scraper for the official gazettes of Parauapebas, Brazil ([PR #1616](https://github.com/okfn-brasil/querido-diario/pull/1616), open).
 

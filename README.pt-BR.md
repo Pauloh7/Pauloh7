@@ -37,6 +37,7 @@ Meus projetos tentam provar que a coleta deu certo, não só supor.
 
 ## 🌱 Open source
 
+- [curl_cffi](https://github.com/lexiforest/curl_cffi) (cliente HTTP em Python que imita navegadores): correção de dois perfis do Safari 18.4 recusados como "not supported" e um teste que experimenta todos os navegadores anunciados ([PR #934](https://github.com/lexiforest/curl_cffi/pull/934), aceito, lançado na 0.18.0).
 - [Querido Diário](https://github.com/okfn-brasil/querido-diario) (Open Knowledge Brasil):
   raspador de diários oficiais de Parauapebas/PA ([PR #1616](https://github.com/okfn-brasil/querido-diario/pull/1616), aberto).
 
